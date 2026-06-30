@@ -4,9 +4,8 @@
 using namespace testing;
 
 TEST(PrimeFactors, PrimeTest) {
-	primeFactors prime;
+	primeFactors prime_factor;
+	vector<int> expected = {};
 
-	int expect = 1;
-	int actual = 1;
-	EXPECT_EQ(expect, actual);
+	EXPECT_EQ(expected, prime_factor.of(1));
 }
