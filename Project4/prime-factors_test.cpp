@@ -3,16 +3,18 @@
 
 using namespace testing;
 
-TEST(PrimeFactors, of1) {
+class PrimeFixture : public Test {
+public: 
 	primeFactors prime_factor;
-	vector<int> expected = {};
+	
+};
 
+TEST_F(PrimeFixture, of1) {
+	vector<int> expected = {};
 	EXPECT_EQ(expected, prime_factor.of(1));
 }
 
-TEST(PrimeFactors, of2) {
-	primeFactors prime_factor;
+TEST_F(PrimeFixture, of2) {
 	vector<int> expected = {2};
-
 	EXPECT_EQ(expected, prime_factor.of(2));
 }
